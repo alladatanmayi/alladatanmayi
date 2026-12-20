@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Tanmayi Allada 👋
 
-<!--
-**alladatanmayi/alladatanmayi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Electronics and Telematics Engineering student at GNITS, Hyderabad (2028).
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer interested in problem-solving, backend development and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Languages:** Java, C, Python
+- **Backend:** Spring Boot, REST APIs
+- **Databases:** MySQL, SQL
+- **Web:** HTML, CSS
+- **Core Concepts:** Data Structures & Algorithms, OOP, Operating Systems
+
+### Featured Projects
+
+- **StudyMate:** AI-powered exam preparation assistant built using Python, Streamlit and NLP.
+- **E-commerce REST API:** Customer management backend using Java, Spring Boot and MySQL.
+
+### Coding Profiles
+
+- [LeetCode](https://leetcode.com/)
+- [CodeChef](https://www.codechef.com/)
+
+### Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/tanmayi-allada-/)
+- [GitHub](https://github.com/alladatanmayi)
